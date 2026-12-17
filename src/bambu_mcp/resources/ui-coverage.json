@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "target": "whole_Bambu_Studio_including_unopened_and_conditional_views",
+  "areas": [
+    {
+      "id": "prepare.printer",
+      "groups": [
+        "printer model",
+        "nozzle size/flow",
+        "bed type",
+        "machine preset dialog",
+        "motion limits",
+        "multiline G-code editor"
+      ],
+      "status": "source_indexed"
+    },
+    {
+      "id": "prepare.filament",
+      "groups": [
+        "project material list",
+        "material preset dialog",
+        "temperatures",
+        "cooling",
+        "flow",
+        "volumetric speed",
+        "retraction overrides",
+        "material mappings",
+        "custom G-code"
+      ],
+      "status": "source_indexed"
+    },
+    {
+      "id": "prepare.process.quality",
+      "groups": [
+        "layer height",
+        "line width",
+        "seam",
+        "precision",
+        "wall generator",
+        "ironing",
+        "conditional advanced fields"
+      ],
+      "status": "source_indexed"
+    },
+    {
+      "id": "prepare.process.strength",
+      "groups": [
+        "walls",
+        "top/bottom shells",
+        "infill",
+        "overlaps",
+        "thin features"
+      ],
+      "status": "source_indexed"
+    },
+    {
+      "id": "prepare.process.speed",
+      "groups": [
+        "feature speeds",
+        "acceleration",
+        "overhangs",
+        "cooling limits",
+        "machine/material ceilings"
+      ],
+      "status": "source_indexed"
+    },
+    {
+      "id": "prepare.process.support",
+      "groups": [
+        "type/style",
+        "threshold",
+        "interface",
+        "Z/XY separation",
+        "support materials",
+        "tree support",
+        "painting interactions"
+      ],
+      "status": "source_indexed"
+    },
+    {
+      "id": "prepare.process.others",
+      "groups": [
+        "adhesion",
+        "skirt/brim",
+        "prime tower",
+        "flush",
+        "sequence",
+        "spiral mode",
+        "fuzzy skin",
+        "special modes"
+      ],
+      "status": "source_indexed"
+    },
+    {
+      "id": "prepare.scopes",
+      "groups": [
+        "global",
+        "object",
+        "part",
+        "modifier",
+        "height range",
+        "filament override",
+        "simple/advanced/expert visibility"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "prepare.model_tools",
+      "groups": [
+        "import",
+        "selection",
+        "move/rotate/scale",
+        "arrange/orient",
+        "lay on face",
+        "split/cut",
+        "repair",
+        "mirror",
+        "text",
+        "measure",
+        "assembly",
+        "right-click menus"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "prepare.painting",
+      "groups": [
+        "support painting",
+        "seam painting",
+        "color painting",
+        "variable layer height",
+        "brush size and modifiers"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "prepare.plates",
+      "groups": [
+        "add/delete/select plates",
+        "plate settings",
+        "plate/object print sequence",
+        "collision/clearance",
+        "plate layout"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "preview",
+      "groups": [
+        "slice one/all plates",
+        "layer/range sliders",
+        "feature colors",
+        "speed/flow/width/temperature views",
+        "time/material estimates",
+        "path warnings",
+        "export sliced files"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "device.status",
+      "groups": [
+        "machine selection",
+        "printer status",
+        "camera",
+        "temperatures",
+        "fan/light",
+        "progress",
+        "HMS",
+        "storage and job history"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "device.commands",
+      "groups": [
+        "send print",
+        "pause/resume/cancel",
+        "temperature targets",
+        "motion/home",
+        "load/unload",
+        "AMS mapping",
+        "device options"
+      ],
+      "status": "planned",
+      "requires": [
+        "actual device capability",
+        "current human authorization",
+        "job/physical state evidence"
+      ]
+    },
+    {
+      "id": "project",
+      "groups": [
+        "project metadata",
+        "notes and related pages",
+        "saved/unsaved state",
+        "project-specific web views"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "calibration",
+      "groups": [
+        "flow dynamics",
+        "flow ratio",
+        "other material calibration entries",
+        "results and application",
+        "machine-specific methods"
+      ],
+      "status": "planned",
+      "requires": [
+        "method available on actual device",
+        "separate physical-print acceptance"
+      ]
+    },
+    {
+      "id": "filament_management",
+      "groups": [
+        "spool/material records",
+        "AMS/feeder slots",
+        "material sync",
+        "humidity/drying entries when supported",
+        "device/material compatibility"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "menus_and_dialogs",
+      "groups": [
+        "File/Edit/View and contextual menus",
+        "open/import/save/export dialogs",
+        "preset management",
+        "settings search",
+        "warnings/confirmations",
+        "preferences and layout",
+        "conditional popup panels"
+      ],
+      "status": "planned"
+    }
+  ],
+  "conditions_to_record_per_adapter": [
+    "software version",
+    "machine",
+    "nozzle/flow type",
+    "plate",
+    "material/series",
+    "feeder/AMS",
+    "firmware capabilities",
+    "UI mode",
+    "selection/scope",
+    "prerequisite switches",
+    "modal state"
+  ],
+  "acceptance_per_parameter": [
+    "locate in correct page and scope",
+    "read baseline",
+    "change one value on a copy",
+    "commit/lose focus",
+    "read effective value and dependencies",
+    "save/reopen if relevant",
+    "slice/preview if relevant",
+    "physical test when required"
+  ],
+  "known_gaps": [
+    "complete semantic field-to-control mapping",
+    "embedded HTML/ImGui text entry",
+    "uncovered multiline, custom menu, model and painting combinations",
+    "full material/device condition matrix",
+    "cross-page native write acceptance beyond the tested subset",
+    "height-range and variable-layer/spatial modifier resolution",
+    "save-as shortcut final outcome and custom-menu adapters",
+    "unattended physical feedback and device execution loop",
+    "current-chat refresh of the new tools; final 0.3 release",
+    "shared-pointer menu dispatch not exercised on the input desktop",
+    "native Windows CLI output transport; help exits without recognizable output"
+  ],
+  "development_tool_count": 46,
+  "scope": "Historical development evidence. Public build and current installation require independent verification.",
+  "native_r2": {
+    "tested_studio_version": "02.09.02.65",
+    "reviewed_groups": 67,
+    "primary_branch_groups": 62,
+    "partly_verified_groups": [
+      "P08",
+      "P17",
+      "P21",
+      "F04",
+      "M08"
+    ],
+    "whole_product_denominator_known": false,
+    "indexed_keys": 774,
+    "fields_with_literal_routes": 442,
+    "source_condition_coverage": 287,
+    "verified_private_gui_workflows": [
+      "support",
+      "clone",
+      "paint",
+      "variable_height"
+    ],
+    "physical_verified": false
+  }
+}

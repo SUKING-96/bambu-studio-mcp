@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bambu-studio-local-mcp"
+version = "0.3.0rc1"
+readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE", "NOTICE.md"]
+description = "Unofficial local MCP for Bambu Studio projects, toolpaths and Windows UI"
+requires-python = ">=3.13"
+dependencies = [
+  "mcp==2.3.0",
+  "pywinauto==0.6.9; sys_platform == 'win32'",
+  "Pillow==13.0.0",
+  "psutil==7.2.2",
+]
+
+[project.scripts]
+bambu-studio-mcp = "bambu_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bambu_mcp = ["resources/*.json", "resources/knowledge/*.json", "resources/knowledge/*.md", "resources/knowledge/*/*.json", "resources/knowledge/*/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

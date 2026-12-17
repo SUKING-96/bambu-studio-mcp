@@ -1,0 +1,841 @@
+{
+  "date": "2026-10-19",
+  "baseline": "02.08.04.57",
+  "installed_base_count": 49,
+  "current_global_catalog_exhaustive": false,
+  "entries": [
+    {
+      "canonical_base_name": "Bambu ABS",
+      "group": "rigid",
+      "aliases": [
+        "Bambu ABS",
+        "ABS"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s7/default/23b4cf2b83d5470bb96d19970b5f3ae8/Bambu_ABS_Technical_Data_Sheet_V3.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu ABS-GF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu ABS-GF",
+        "ABS-GF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/2450f3fe0251448c91c5a191b7cb6a1e.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu ASA",
+      "group": "rigid",
+      "aliases": [
+        "Bambu ASA",
+        "ASA"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s6/default/475e2664ff4d428fad1ffd93677c3b20/Bambu_ASA_Technical_Data_Sheet.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu ASA-Aero",
+      "group": "rigid",
+      "aliases": [
+        "Bambu ASA-Aero",
+        "ASA-Aero"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s1/default/02b005fdf02d450084e3128f7cf0c36f/Bambu_ASA_Aero_Technical_Data_Sheet.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu ASA-CF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu ASA-CF",
+        "ASA-CF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/8bf21b8c53ef4442afe9b9a7f60a5c27.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PA-CF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PA-CF",
+        "PA-CF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://blog.bambulab.com/bambu-carbon-fiber-filaments/"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PA6-CF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PA6-CF",
+        "PA6-CF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/b2abc59ac250492b979a52f1ce3e61b3.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PA6-GF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PA6-GF",
+        "PA6-GF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/9cc66b5489ab40ee833cdc8d9ada2254.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PAHT-CF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PAHT-CF",
+        "PAHT-CF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/7166b20bc68f4c87b32c972b856eeb4b.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PC",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PC",
+        "PC"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/a52afdccddfd448583d119587122c8c5.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PC FR",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PC FR",
+        "PC FR"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s6/default/280fecd3890948588fb95ac91013b7ba/Bambu_PC_FR_Technical_Data_Sheet.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PET-CF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PET-CF",
+        "PET-CF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/9690d6226f024acab2ba0dd52dabb654.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PETG Basic",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PETG Basic",
+        "PETG Basic"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s1/default/cb94589bf7994fdcbfa833badefae9cd/Bambu_PETG_Basic_Technical_Data_Sheet.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PETG HF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PETG HF",
+        "PETG HF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/3a230e260a3a47c2b0db0156e07eef91.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PETG Matte",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PETG Matte",
+        "PETG Matte"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://forum.bambulab.com/t/petg-matte-is-here-prints-like-pla-lasts-like-petg/260388"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PETG Translucent",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PETG Translucent",
+        "PETG Translucent"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s1/default/338c9cd853fd44d9b6ed354a49048e72/Bambu_PETG_Translucent_Technical_Data_Sheet.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PETG-CF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PETG-CF",
+        "PETG-CF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/626e4f424bf345ae965ad0ddfcaf2459.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Aero",
+      "group": "pla",
+      "aliases": [
+        "PLA Aero"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/cbc8b808aaf84ead9bb3b0b9b43e66af.pdf",
+        "https://us.store.bambulab.com/products/pla-aero"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Basic",
+      "group": "pla",
+      "aliases": [
+        "PLA Basic",
+        "PLA Basic Gradient"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s1/default/58b85d0f3db94878854a28fdb8a0006e/Bambu_PLA_Basic_Technical_Data_Sheet.pdf",
+        "https://us.store.bambulab.com/products/pla-basic-filament",
+        "https://us.store.bambulab.com/products/pla-basic-gradient"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Dynamic",
+      "group": "pla",
+      "aliases": [
+        "PLA Dynamic"
+      ],
+      "physical_verified": false,
+      "primary_sources": [],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Galaxy",
+      "group": "pla",
+      "aliases": [
+        "PLA Galaxy"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/8f0b6b2741e3498689c2c7706374c482.pdf",
+        "https://us.store.bambulab.com/products/pla-galaxy"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Glow",
+      "group": "pla",
+      "aliases": [
+        "PLA Glow"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/cd34cf072d14484bbf027290d16abe9b.pdf",
+        "https://us.store.bambulab.com/products/pla-glow"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Lite",
+      "group": "pla",
+      "aliases": [
+        "PLA Lite"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s7/default/18f44e818d5f41ed8876364ecbb7af8d/PLA_Pure-TDS.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Marble",
+      "group": "pla",
+      "aliases": [
+        "PLA Marble"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/b81e083c7d1f4e2182ef749d48f9ec86.pdf",
+        "https://us.store.bambulab.com/products/pla-marble"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Matte",
+      "group": "pla",
+      "aliases": [
+        "PLA Matte"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s7/default/5b061f2feeac4ba88f355a33248bbda7/Bambu_PLA_Matte_Technical_Data_Sheet.pdf",
+        "https://us.store.bambulab.com/products/pla-matte"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Metal",
+      "group": "pla",
+      "aliases": [
+        "PLA Metal"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/c6c28a13ba294c6f9fe62755ec9188fa.pdf",
+        "https://us.store.bambulab.com/products/pla-metal"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Pure",
+      "group": "pla",
+      "aliases": [
+        "PLA Pure"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://blog.bambulab.com/introducing-bambu-lab-pla-pure-a-filament-made-for-printing-where-you-live/",
+        "https://store.bblcdn.com/s7/default/18f44e818d5f41ed8876364ecbb7af8d/PLA_Pure-TDS.pdf",
+        "https://us.store.bambulab.com/en/products/pla-pure"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Silk",
+      "group": "pla",
+      "aliases": [
+        "PLA Silk",
+        "PLA Silk Multi-Color",
+        "PLA Silk Multi Color",
+        "PLA Silk Dual Color",
+        "PLA Silk Dual-Color",
+        "PLA Silk Gradient"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://jp.store.bambulab.com/en/products/pla-silk-multi-color",
+        "https://store.bblcdn.com/295ef97080284984bc5222d90974339f.pdf",
+        "https://us.store.bambulab.com/products/pla-silk-dual-color"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Silk+",
+      "group": "pla",
+      "aliases": [
+        "PLA Silk+"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://us.store.bambulab.com/products/pla-silk-upgrade"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Sparkle",
+      "group": "pla",
+      "aliases": [
+        "PLA Sparkle"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/169532c9ce4d4610a9e85d92c0222bb9.pdf",
+        "https://us.store.bambulab.com/products/pla-sparkle"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Tough",
+      "group": "pla",
+      "aliases": [
+        "PLA Tough"
+      ],
+      "physical_verified": false,
+      "primary_sources": [],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Tough+",
+      "group": "pla",
+      "aliases": [
+        "PLA Tough+"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s7/default/80a85371db2e40bda97069d283fed76c/BambuPLA_Tough_TechnicalData_Sheet_(2).pdf",
+        "https://us.store.bambulab.com/products/pla-tough-upgrade"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Translucent",
+      "group": "pla",
+      "aliases": [
+        "PLA Translucent"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s7/default/729a8bf233e9474db25c8d5be1e64a00/Bambu_PLA_Translucent_Technical_Data_Sheet.pdf",
+        "https://us.store.bambulab.com/products/pla-translucent"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA Wood",
+      "group": "pla",
+      "aliases": [
+        "PLA Wood"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s4/default/6fda0ae88e5a4e66bb5d58f2968eee42/Bambus_PLA_Wood_Technical_Data_Sheet.pdf",
+        "https://us.store.bambulab.com/products/pla-wood"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PLA-CF",
+      "group": "pla",
+      "aliases": [
+        "PLA-CF",
+        "Bambu PLA CF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/842f399d4e274507953a5231126ec8c1.pdf",
+        "https://us.store.bambulab.com/products/pla-cf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PPA-CF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PPA-CF",
+        "PPA-CF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/05b0e4ca5ee14a4cb378cfa48df24f91.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PPS-CF",
+      "group": "rigid",
+      "aliases": [
+        "Bambu PPS-CF",
+        "PPS-CF"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/1757c01402614b768efbce1f9848b841.pdf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu PVA",
+      "group": "flex-support",
+      "aliases": [],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/s7/default/868930e5a44944258586caa250cc8143/Bambu_PVA_Technical_Data_Sheet.pdf",
+        "https://us.store.bambulab.com/products/pva",
+        "https://wiki.bambulab.com/en/filament-acc/filament/pva-printing-guide"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu Support For PA PET",
+      "group": "flex-support",
+      "aliases": [
+        "Bambu Support For PA/PET"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/3639e3f7aee64b04b244501aba409099.pdf",
+        "https://us.store.bambulab.com/products/support-for-pa-pet"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu Support For PLA",
+      "group": "flex-support",
+      "aliases": [],
+      "physical_verified": false,
+      "primary_sources": [],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu Support For PLA-PETG",
+      "group": "flex-support",
+      "aliases": [
+        "Bambu Support For PLA/PETG"
+      ],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/d09d55778d42495db121e28a3b04a4c5.pdf",
+        "https://us.store.bambulab.com/products/support-for-pla-petg"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu Support G",
+      "group": "flex-support",
+      "aliases": [],
+      "physical_verified": false,
+      "primary_sources": [],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu Support W",
+      "group": "flex-support",
+      "aliases": [],
+      "physical_verified": false,
+      "primary_sources": [],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu Support for ABS",
+      "group": "flex-support",
+      "aliases": [],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://store.bblcdn.com/4ea7b59ca78c485f828115735ed35050.pdf",
+        "https://us.store.bambulab.com/products/support-for-abs"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu TPU 85A",
+      "group": "flex-support",
+      "aliases": [],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://asia.store.bambulab.com/collections/bambu-lab-ams/products/ams-ht",
+        "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+        "https://wiki.bambulab.com/en/h2/h2d-tpu-printing-guide",
+        "https://wiki.bambulab.com/en/knowledge-sharing/tpu-printing-guide"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu TPU 90A",
+      "group": "flex-support",
+      "aliases": [],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://asia.store.bambulab.com/collections/bambu-lab-ams/products/ams-ht",
+        "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+        "https://wiki.bambulab.com/en/h2/h2d-tpu-printing-guide",
+        "https://wiki.bambulab.com/en/knowledge-sharing/tpu-printing-guide"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu TPU 95A",
+      "group": "flex-support",
+      "aliases": [],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://asia.store.bambulab.com/collections/bambu-lab-ams/products/ams-ht",
+        "https://us.store.bambulab.com/products/tpu-95a-hf"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu TPU 95A HF",
+      "group": "flex-support",
+      "aliases": [],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://asia.store.bambulab.com/collections/bambu-lab-ams/products/ams-ht",
+        "https://store.bblcdn.com/58df32731eab4c90a7dac9b12e13ba88.pdf",
+        "https://us.store.bambulab.com/products/tpu-95a-hf",
+        "https://wiki.bambulab.com/en/h2/h2d-tpu-printing-guide",
+        "https://wiki.bambulab.com/en/knowledge-sharing/tpu-printing-guide"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    },
+    {
+      "canonical_base_name": "Bambu TPU for AMS",
+      "group": "flex-support",
+      "aliases": [],
+      "physical_verified": false,
+      "primary_sources": [
+        "https://asia.store.bambulab.com/collections/bambu-lab-ams/products/ams-ht",
+        "https://store.bblcdn.com/s5/default/0a98353dce6d486ca848b21d2b19a207.pdf",
+        "https://us.store.bambulab.com/products/tpu-for-ams",
+        "https://wiki.bambulab.com/en/h2/h2d-tpu-printing-guide",
+        "https://wiki.bambulab.com/en/knowledge-sharing/tpu-printing-guide"
+      ],
+      "evidence_status": "historical_profile_name_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    }
+  ],
+  "additional_current_products": [
+    {
+      "canonical_base_name": "Support for PLA (New Version)",
+      "aliases": [],
+      "primary_sources": [
+        "https://store.bblcdn.com/s2/default/200ef29f5cd04b20ba6c2c86f0cc3ec0/Bambus_Support_for_PLA_Technical_Data_Sheet.pdf",
+        "https://us.store.bambulab.com/products/support-for-pla-new"
+      ],
+      "physical_verified": false,
+      "evidence_status": "historical_product_link_only",
+      "mandatory_corrections": "research-corrections.md",
+      "unresolved": [
+        "Check exact spool, feed path, hardware, firmware and current manufacturer guidance."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Merge only this table into the client configuration, adapting both paths.
+# Use a unique name if another server already exists. This file is not auto-loaded.
+[mcp_servers.bambu_studio_preview]
+command = 'C:\Tools\bambu-studio-mcp\.venv\Scripts\python.exe'
+args = ['-X', 'utf8', '-m', 'bambu_mcp.server', '--mode', 'read-only', '--exe', 'C:\Program Files\Bambu Studio\bambu-studio.exe']
+startup_timeout_sec = 45
+tool_timeout_sec = 60

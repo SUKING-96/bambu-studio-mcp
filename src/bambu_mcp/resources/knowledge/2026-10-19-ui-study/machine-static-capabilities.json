@@ -1,0 +1,652 @@
+{
+  "captured_at_utc": "2026-10-18T16:58:37.325971+00:00",
+  "not_proven": [
+    "installed_optional_hardware",
+    "firmware_support",
+    "native_effective_configuration",
+    "specific_material_permission",
+    "physical_machine_identity"
+  ],
+  "model_count": 14,
+  "evidence_level": "02.08.04.57 model identifiers and 0.4 mm static profile facts only",
+  "models": [
+    {
+      "name": "Bambu Lab X1 Carbon",
+      "model_id": "BL-P001",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "auxiliary_fan": {
+          "value": "1",
+          "source": "fdm_machine_common"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1"
+          ],
+          "source": "fdm_machine_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow"
+          ],
+          "source": "Bambu Lab X1 Carbon 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab X1",
+      "model_id": "BL-P002",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "auxiliary_fan": {
+          "value": "0",
+          "source": "Bambu Lab X1 0.4 nozzle"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1"
+          ],
+          "source": "fdm_machine_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow"
+          ],
+          "source": "Bambu Lab X1 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab X1E",
+      "model_id": "C13",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "1",
+          "source": "Bambu Lab X1E 0.4 nozzle"
+        },
+        "auxiliary_fan": {
+          "value": "1",
+          "source": "fdm_machine_common"
+        },
+        "support_air_filtration": {
+          "value": "1",
+          "source": "Bambu Lab X1E 0.4 nozzle"
+        },
+        "support_cooling_filter": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1"
+          ],
+          "source": "fdm_machine_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow"
+          ],
+          "source": "Bambu Lab X1E 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab P1P",
+      "model_id": "C11",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "auxiliary_fan": {
+          "value": "0",
+          "source": "Bambu Lab P1P 0.4 nozzle"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1"
+          ],
+          "source": "fdm_machine_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow"
+          ],
+          "source": "Bambu Lab P1P 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab P1S",
+      "model_id": "C12",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "auxiliary_fan": {
+          "value": "1",
+          "source": "fdm_machine_common"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1"
+          ],
+          "source": "fdm_machine_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow"
+          ],
+          "source": "Bambu Lab P1S 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab A1 mini",
+      "model_id": "N1",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "auxiliary_fan": {
+          "value": "0",
+          "source": "Bambu Lab A1 mini 0.4 nozzle"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1"
+          ],
+          "source": "fdm_machine_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab A1",
+      "model_id": "N2S",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "auxiliary_fan": {
+          "value": "0",
+          "source": "Bambu Lab A1 0.4 nozzle"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1"
+          ],
+          "source": "fdm_machine_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab H2D",
+      "model_id": "O1D",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "1",
+          "source": "Bambu Lab H2D 0.4 nozzle"
+        },
+        "auxiliary_fan": {
+          "value": "1",
+          "source": "fdm_machine_common"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "1",
+          "source": "Bambu Lab H2D 0.4 nozzle"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive",
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_002_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1",
+            "1"
+          ],
+          "source": "fdm_bbl_3dp_002_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow",
+            "Direct Drive E3D High Flow",
+            "Direct Drive Standard",
+            "Direct Drive High Flow",
+            "Direct Drive TPU High Flow",
+            "Direct Drive E3D High Flow"
+          ],
+          "source": "Bambu Lab H2D 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab H2D Pro",
+      "model_id": "O1E",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "1",
+          "source": "Bambu Lab H2D Pro 0.4 nozzle"
+        },
+        "auxiliary_fan": {
+          "value": "1",
+          "source": "fdm_machine_common"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "1",
+          "source": "Bambu Lab H2D Pro 0.4 nozzle"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive",
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_002_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1",
+            "1"
+          ],
+          "source": "fdm_bbl_3dp_002_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow",
+            "Direct Drive Standard",
+            "Direct Drive High Flow",
+            "Direct Drive TPU High Flow"
+          ],
+          "source": "Bambu Lab H2D Pro 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab H2S",
+      "model_id": "O1S",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "1",
+          "source": "Bambu Lab H2S 0.4 nozzle"
+        },
+        "auxiliary_fan": {
+          "value": "1",
+          "source": "fdm_machine_common"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "1",
+          "source": "Bambu Lab H2S 0.4 nozzle"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1"
+          ],
+          "source": "fdm_machine_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow",
+            "Direct Drive E3D High Flow"
+          ],
+          "source": "Bambu Lab H2S 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab P2S",
+      "model_id": "N7",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "auxiliary_fan": {
+          "value": "1",
+          "source": "fdm_machine_common"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1"
+          ],
+          "source": "fdm_machine_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow",
+            "Direct Drive E3D High Flow"
+          ],
+          "source": "Bambu Lab P2S 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab H2C",
+      "model_id": "O1C2",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "1",
+          "source": "Bambu Lab H2C 0.4 nozzle"
+        },
+        "auxiliary_fan": {
+          "value": "1",
+          "source": "fdm_machine_common"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "1",
+          "source": "Bambu Lab H2C 0.4 nozzle"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive",
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_002_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1",
+            "6"
+          ],
+          "source": "Bambu Lab H2C 0.4 nozzle"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow",
+            "Direct Drive E3D High Flow",
+            "Direct Drive Standard",
+            "Direct Drive High Flow"
+          ],
+          "source": "Bambu Lab H2C 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab X2D",
+      "model_id": "N6",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "1",
+          "source": "Bambu Lab X2D 0.4 nozzle"
+        },
+        "auxiliary_fan": {
+          "value": "1",
+          "source": "fdm_machine_common"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive",
+            "Bowden"
+          ],
+          "source": "Bambu Lab X2D 0.4 nozzle"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1",
+            "1"
+          ],
+          "source": "fdm_bbl_3dp_002_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard",
+            "Direct Drive High Flow",
+            "Direct Drive E3D High Flow",
+            "Bowden Standard",
+            "Bowden High Flow",
+            "Bowden E3D High Flow"
+          ],
+          "source": "Bambu Lab X2D 0.4 nozzle"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    },
+    {
+      "name": "Bambu Lab A2L",
+      "model_id": "N9",
+      "model_extruder_type": null,
+      "model_extruder_max_nozzle_count": null,
+      "resolved_profile_fields": {
+        "support_chamber_temp_control": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "auxiliary_fan": {
+          "value": "0",
+          "source": "Bambu Lab A2L 0.4 nozzle"
+        },
+        "support_air_filtration": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "support_cooling_filter": {
+          "value": "0",
+          "source": "fdm_machine_common"
+        },
+        "extruder_type": {
+          "value": [
+            "Direct Drive"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        },
+        "extruder_max_nozzle_count": {
+          "value": [
+            "1"
+          ],
+          "source": "fdm_machine_common"
+        },
+        "printer_extruder_variant": {
+          "value": [
+            "Direct Drive Standard"
+          ],
+          "source": "fdm_bbl_3dp_001_common"
+        }
+      },
+      "default_materials_are_preset_references_not_hardware_permission": true
+    }
+  ]
+}
